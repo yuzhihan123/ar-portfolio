@@ -1,0 +1,33 @@
+import { sitePath } from "./site-path.js";
+import{n as e,r as t}from"./rolldown-runtime-S-ySWqyJ.js";import{i as n,r}from"./framework-CXnKph_e.js";var i=e({DJI_HERO_VIDEOS:()=>s,DjiRippleHero:()=>f,DjiVideoCarousel:()=>p}),a=t(n(),1),o=r(),s=[{id:`cover-motion`,src:sitePath(`assets/dji-avata-360/hero/封面视频.mp4`),poster:sitePath(`assets/dji-avata-360/hero/cover.jpg`),label:`DJI Avata 360 project motion preview`}],c=`
+  attribute vec2 aPosition;
+  varying vec2 vUv;
+  void main() {
+    vUv = aPosition * 0.5 + 0.5;
+    gl_Position = vec4(aPosition, 0.0, 1.0);
+  }
+`,l=`
+  precision mediump float;
+  uniform sampler2D uImage;
+  uniform vec2 uPointer;
+  uniform float uStrength;
+  uniform float uTime;
+  uniform float uImageAspect;
+  uniform float uViewportAspect;
+  varying vec2 vUv;
+
+  void main() {
+    vec2 coverScale = vec2(
+      max(1.0, uImageAspect / uViewportAspect),
+      max(1.0, uViewportAspect / uImageAspect)
+    );
+    vec2 uv = (vUv - 0.5) * coverScale + 0.5;
+    vec2 delta = vUv - uPointer;
+    float distanceFromPointer = length(delta);
+    float ring = sin(distanceFromPointer * 72.0 - uTime * 5.0);
+    float envelope = exp(-distanceFromPointer * 9.0) * exp(-uStrength * 0.7);
+    vec2 direction = distanceFromPointer > 0.001 ? normalize(delta) : vec2(0.0);
+    uv += direction * ring * envelope * uStrength * 0.018;
+    gl_FragColor = texture2D(uImage, uv);
+  }
+`;function u(e,t,n){let r=e.createShader(t);return r?(e.shaderSource(r,n),e.compileShader(r),e.getShaderParameter(r,e.COMPILE_STATUS)?r:(e.deleteShader(r),null)):null}function d(e){let t=u(e,e.VERTEX_SHADER,c),n=u(e,e.FRAGMENT_SHADER,l);if(!t||!n)return null;let r=e.createProgram();return r?(e.attachShader(r,t),e.attachShader(r,n),e.linkProgram(r),e.deleteShader(t),e.deleteShader(n),e.getProgramParameter(r,e.LINK_STATUS)?r:(e.deleteProgram(r),null)):null}function f({children:e}){let t=(0,a.useRef)(null),n=(0,a.useRef)(null),r=(0,a.useRef)(null),[i,s]=(0,a.useState)(!1);return(0,a.useEffect)(()=>{let e=t.current,i=n.current,a=r.current;if(!e||!i||!a||window.matchMedia(`(prefers-reduced-motion: reduce)`).matches||!window.matchMedia(`(pointer: fine)`).matches)return;let o=e.getContext(`webgl`,{alpha:!1,antialias:!1});if(!o)return;let c=d(o);if(!c)return;let l=o.createBuffer(),u=o.createTexture();if(!l||!u)return;o.bindBuffer(o.ARRAY_BUFFER,l),o.bufferData(o.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),o.STATIC_DRAW),o.bindTexture(o.TEXTURE_2D,u),o.texParameteri(o.TEXTURE_2D,o.TEXTURE_WRAP_S,o.CLAMP_TO_EDGE),o.texParameteri(o.TEXTURE_2D,o.TEXTURE_WRAP_T,o.CLAMP_TO_EDGE),o.texParameteri(o.TEXTURE_2D,o.TEXTURE_MIN_FILTER,o.LINEAR),o.texParameteri(o.TEXTURE_2D,o.TEXTURE_MAG_FILTER,o.LINEAR);let f=o.getAttribLocation(c,`aPosition`),p=o.getUniformLocation(c,`uImage`),m=o.getUniformLocation(c,`uPointer`),h=o.getUniformLocation(c,`uStrength`),g=o.getUniformLocation(c,`uTime`),_=o.getUniformLocation(c,`uImageAspect`),v=o.getUniformLocation(c,`uViewportAspect`),y={x:-2,y:-2},b=0,x=0,S=!1,C=!1,w=0,T=()=>{let t=a.getBoundingClientRect(),n=Math.min(window.devicePixelRatio||1,2);e.width=Math.max(1,Math.round(t.width*n)),e.height=Math.max(1,Math.round(t.height*n)),e.style.width=`${t.width}px`,e.style.height=`${t.height}px`,o.viewport(0,0,e.width,e.height)},E=t=>{if(C)return;let n=t/1e3,r=Math.min(.05,n-w||.016);w=n,b=Math.max(0,b-r*.72),o.useProgram(c),o.bindBuffer(o.ARRAY_BUFFER,l),o.enableVertexAttribArray(f),o.vertexAttribPointer(f,2,o.FLOAT,!1,0,0),o.activeTexture(o.TEXTURE0),o.bindTexture(o.TEXTURE_2D,u),o.uniform1i(p,0),o.uniform2f(m,y.x,y.y),o.uniform1f(h,b),o.uniform1f(g,n),o.uniform1f(_,i.naturalWidth/i.naturalHeight),o.uniform1f(v,e.width/e.height),o.drawArrays(o.TRIANGLE_STRIP,0,4),b>.002?x=window.requestAnimationFrame(E):S=!1},D=()=>{!i.naturalWidth||!i.naturalHeight||(o.bindTexture(o.TEXTURE_2D,u),o.pixelStorei(o.UNPACK_FLIP_Y_WEBGL,!0),o.texImage2D(o.TEXTURE_2D,0,o.RGBA,o.RGBA,o.UNSIGNED_BYTE,i),T(),s(!0),S=!0,x=window.requestAnimationFrame(E))},O=e=>{let t=a.getBoundingClientRect();y.x=(e.clientX-t.left)/t.width,y.y=1-(e.clientY-t.top)/t.height,b=Math.min(1.35,b+.28),S||(S=!0,w=performance.now()/1e3,x=window.requestAnimationFrame(E))},k=()=>{y.x=-2,y.y=-2,b=Math.min(b,.18)},A=typeof ResizeObserver<`u`?new ResizeObserver(T):null;return i.addEventListener(`load`,D,{once:!0}),a.addEventListener(`pointermove`,O),a.addEventListener(`pointerleave`,k),A?.observe(a),i.complete&&D(),()=>{C=!0,i.removeEventListener(`load`,D),a.removeEventListener(`pointermove`,O),a.removeEventListener(`pointerleave`,k),A?.disconnect(),window.cancelAnimationFrame(x),o.deleteTexture(u),o.deleteBuffer(l),o.deleteProgram(c)}},[]),(0,o.jsxs)(`section`,{ref:r,className:`dji-ripple-hero`,"aria-label":`DJI Avata 360 project cover`,children:[(0,o.jsx)(`img`,{ref:n,className:`dji-ripple-poster ${i?`is-hidden`:``}`,src:sitePath(`assets/dji-avata-360/hero/cover.jpg`),alt:``}),(0,o.jsx)(`canvas`,{ref:t,className:`dji-ripple-canvas ${i?`is-ready`:``}`,"aria-hidden":`true`}),(0,o.jsx)(`div`,{className:`dji-ripple-shade`,"aria-hidden":`true`}),(0,o.jsx)(`div`,{className:`dji-ripple-content`,children:e})]})}function p(){let e=(0,a.useRef)(null),[t,n]=(0,a.useState)(0),[r,i]=(0,a.useState)(!1),c=s[t];return(0,a.useEffect)(()=>{let t=e.current;if(!t)return;let n=window.matchMedia(`(prefers-reduced-motion: reduce)`),r=()=>{if(document.hidden||n.matches){t.pause();return}t.play().catch(()=>void 0)},i=()=>r(),a=typeof IntersectionObserver<`u`?new IntersectionObserver(([e])=>{e.isIntersecting?r():t.pause()},{threshold:.1}):null;return a?.observe(t),document.addEventListener(`visibilitychange`,i),n.addEventListener(`change`,r),r(),()=>{a?.disconnect(),document.removeEventListener(`visibilitychange`,i),n.removeEventListener(`change`,r),t.pause()}},[t,r]),(0,o.jsxs)(`section`,{className:`dji-hmi-hero`,"aria-label":`RTH Message Strategy video introduction`,children:[(0,o.jsxs)(`div`,{className:`dji-hmi-hero-media`,children:[r?(0,o.jsx)(`img`,{className:`dji-hmi-hero-poster`,src:c.poster,alt:``}):(0,o.jsx)(`video`,{ref:e,className:`dji-hmi-hero-video`,src:c.src,poster:c.poster,muted:!0,playsInline:!0,preload:`metadata`,onEnded:()=>n(e=>(e+1)%s.length),onError:()=>i(!0),"aria-hidden":`true`},c.id),(0,o.jsx)(`div`,{className:`dji-hmi-hero-shade`,"aria-hidden":`true`})]}),(0,o.jsxs)(`div`,{className:`dji-hmi-hero-copy`,children:[(0,o.jsx)(`span`,{className:`dji-project-kicker`,children:`RTH INTERACTION STRATEGY / 2026`}),(0,o.jsx)(`h1`,{children:`RTH Message Strategy`}),(0,o.jsx)(`p`,{children:`自动返航消息策略梳理与交互验证`}),(0,o.jsx)(`span`,{className:`dji-hmi-hero-detail`,children:`返航能力评估 · HUD 状态 · 用户接管 · 路径交互模拟`})]})]})}export{f as n,i as t};

@@ -1,0 +1,1854 @@
+{
+  "source_commit": "a34ca55feac705da305358f24d2ee8d424c0f68e",
+  "css": {
+    "assets/StageSyncDetail-BuLuDBz6.css": "1a800380c255b8717fc01de0485b41e156964eeb49acf9bc7cdd1c80b81a47ac",
+    "assets/AgentLabWorkspace-CtYPxfXk.css": "c780f04e0fa44a128adc1670ecffb17edf34fed00fc6f05742bb042ee52cccde",
+    "assets/index-BNdk592v.css": "25ac9996d941f97da8725695ad3561e1bf6113b58d82833e34aaba889cb81490",
+    "projects/ar-cocktail/case-study.css": "eb143c8104f40650e1794923d46b63d48b8eb3f4e9ebe7b993246f19bef7adab"
+  },
+  "detail_classes": {
+    "about/index.html": [
+      [
+        "main",
+        "about-detail-page about-standalone-page"
+      ],
+      [
+        "header",
+        "detail-topbar about-standalone-topbar"
+      ],
+      [
+        "a",
+        "detail-return"
+      ],
+      [
+        "div",
+        "detail-identity"
+      ],
+      [
+        "a",
+        "contact-button"
+      ],
+      [
+        "div",
+        "about-me-reader"
+      ],
+      [
+        "div",
+        "about-sticky-layer"
+      ],
+      [
+        "figure",
+        "about-portrait"
+      ],
+      [
+        "img",
+        "about-portrait-image"
+      ],
+      [
+        "div",
+        "about-me-flow"
+      ],
+      [
+        "section",
+        "about-profile"
+      ],
+      [
+        "div",
+        "about-profile-data"
+      ],
+      [
+        "div",
+        "about-profile-row"
+      ],
+      [
+        "div",
+        "about-profile-row"
+      ],
+      [
+        "div",
+        "about-profile-row"
+      ],
+      [
+        "div",
+        "about-profile-row about-email-row"
+      ],
+      [
+        "i",
+        "about-copy-icon"
+      ],
+      [
+        "p",
+        "about-copy-status "
+      ],
+      [
+        "span",
+        "about-scroll-cue"
+      ],
+      [
+        "section",
+        "about-timeline"
+      ],
+      [
+        "header",
+        "about-timeline-heading"
+      ],
+      [
+        "div",
+        "about-timeline-track"
+      ],
+      [
+        "article",
+        "about-experience"
+      ],
+      [
+        "div",
+        "about-experience-copy"
+      ],
+      [
+        "p",
+        "about-company"
+      ],
+      [
+        "div",
+        "about-experience-meta"
+      ],
+      [
+        "article",
+        "about-experience"
+      ],
+      [
+        "div",
+        "about-experience-copy"
+      ],
+      [
+        "p",
+        "about-company"
+      ],
+      [
+        "div",
+        "about-experience-meta"
+      ]
+    ],
+    "avm-apa/index.html": [
+      [
+        "div",
+        "min-h-screen overflow-hidden bg-[#050507] text-white transition-all duration-[850ms] ease-[cubic-bezier(.22,1,.36,1)] opacity-0 scale-[0.97]"
+      ],
+      [
+        "main",
+        "avm-standalone-page"
+      ],
+      [
+        "header",
+        "detail-topbar avm-standalone-topbar"
+      ],
+      [
+        "a",
+        "detail-return"
+      ],
+      [
+        "div",
+        "detail-identity"
+      ],
+      [
+        "a",
+        "contact-button"
+      ],
+      [
+        "div",
+        "avm-detail-content"
+      ],
+      [
+        "section",
+        "avm-hero"
+      ],
+      [
+        "div",
+        "avm-hero-media"
+      ],
+      [
+        "div",
+        "avm-hero-poster"
+      ],
+      [
+        "iframe",
+        "avm-hero-video avm-hero-vimeo "
+      ],
+      [
+        "div",
+        "avm-hero-shade"
+      ],
+      [
+        "div",
+        "avm-hero-title-wrap"
+      ],
+      [
+        "div",
+        "avm-hero-title-card"
+      ],
+      [
+        "div",
+        "avm-hero-subtitles"
+      ],
+      [
+        "div",
+        "relative isolate overflow-hidden bg-[#020617] avm-workflow-section"
+      ],
+      [
+        "div",
+        "pointer-events-none absolute inset-0 z-0"
+      ],
+      [
+        "div",
+        "relative z-10"
+      ],
+      [
+        "div",
+        "avm-workflow-inner"
+      ],
+      [
+        "div",
+        "avm-workflow-layout"
+      ],
+      [
+        "main",
+        "avm-stage-column"
+      ],
+      [
+        "section",
+        "avm-stage-screen avm-stage-screen-early"
+      ],
+      [
+        "h2",
+        "avm-workflow-title"
+      ],
+      [
+        "div",
+        "avm-stage-screen-heading"
+      ],
+      [
+        "div",
+        "avm-device-stack avm-stage-device-stack avm-stage-device-stack-2"
+      ],
+      [
+        "div",
+        "avm-device-slot is-active"
+      ],
+      [
+        "div",
+        "avm-bezel-device"
+      ],
+      [
+        "img",
+        "avm-bezel-art"
+      ],
+      [
+        "div",
+        "avm-bezel-screen"
+      ],
+      [
+        "div",
+        "avm-report-scroll"
+      ],
+      [
+        "div",
+        "avm-device-slot is-secondary"
+      ],
+      [
+        "div",
+        "avm-bezel-device"
+      ],
+      [
+        "img",
+        "avm-bezel-art"
+      ],
+      [
+        "div",
+        "avm-bezel-screen"
+      ],
+      [
+        "div",
+        "avm-report-scroll"
+      ],
+      [
+        "section",
+        "avm-stage-screen avm-stage-screen-mid"
+      ],
+      [
+        "div",
+        "avm-stage-screen-heading"
+      ],
+      [
+        "div",
+        "avm-device-stack avm-stage-device-stack avm-stage-device-stack-2"
+      ],
+      [
+        "div",
+        "avm-device-slot is-active"
+      ],
+      [
+        "div",
+        "avm-bezel-device"
+      ],
+      [
+        "img",
+        "avm-bezel-art"
+      ],
+      [
+        "div",
+        "avm-bezel-screen"
+      ],
+      [
+        "div",
+        "avm-report-scroll"
+      ],
+      [
+        "div",
+        "avm-device-slot is-secondary"
+      ],
+      [
+        "div",
+        "avm-bezel-device"
+      ],
+      [
+        "img",
+        "avm-bezel-art"
+      ],
+      [
+        "div",
+        "avm-bezel-screen"
+      ],
+      [
+        "div",
+        "avm-report-scroll"
+      ],
+      [
+        "section",
+        "avm-stage-screen avm-stage-screen-late"
+      ],
+      [
+        "div",
+        "avm-stage-screen-heading"
+      ],
+      [
+        "div",
+        "avm-device-stack avm-stage-device-stack avm-stage-device-stack-1"
+      ],
+      [
+        "div",
+        "avm-device-slot is-active"
+      ],
+      [
+        "div",
+        "avm-bezel-device"
+      ],
+      [
+        "img",
+        "avm-bezel-art"
+      ],
+      [
+        "div",
+        "avm-bezel-screen"
+      ],
+      [
+        "video",
+        "avm-mockup-video"
+      ],
+      [
+        "aside",
+        "avm-workflow-sidebar "
+      ],
+      [
+        "section",
+        "avm-sidebar-stage"
+      ],
+      [
+        "div",
+        "avm-stage-heading"
+      ],
+      [
+        "div",
+        "avm-workflow-nodes"
+      ],
+      [
+        "button",
+        "avm-workflow-node is-active"
+      ],
+      [
+        "span",
+        "avm-node-index"
+      ],
+      [
+        "span",
+        "avm-node-copy"
+      ],
+      [
+        "button",
+        "avm-workflow-node "
+      ],
+      [
+        "span",
+        "avm-node-index"
+      ],
+      [
+        "span",
+        "avm-node-copy"
+      ],
+      [
+        "section",
+        "avm-sidebar-stage"
+      ],
+      [
+        "div",
+        "avm-stage-heading"
+      ],
+      [
+        "div",
+        "avm-workflow-nodes"
+      ],
+      [
+        "button",
+        "avm-workflow-node "
+      ],
+      [
+        "span",
+        "avm-node-index"
+      ],
+      [
+        "span",
+        "avm-node-copy"
+      ],
+      [
+        "button",
+        "avm-workflow-node "
+      ],
+      [
+        "span",
+        "avm-node-index"
+      ],
+      [
+        "span",
+        "avm-node-copy"
+      ],
+      [
+        "section",
+        "avm-sidebar-stage"
+      ],
+      [
+        "div",
+        "avm-stage-heading"
+      ],
+      [
+        "div",
+        "avm-workflow-nodes"
+      ],
+      [
+        "button",
+        "avm-workflow-node "
+      ],
+      [
+        "span",
+        "avm-node-index"
+      ],
+      [
+        "span",
+        "avm-node-copy"
+      ]
+    ],
+    "projects/stagesync/index.html": [
+      [
+        "main",
+        "stagesync-page"
+      ],
+      [
+        "header",
+        "detail-topbar dji-detail-topbar"
+      ],
+      [
+        "a",
+        "detail-return"
+      ],
+      [
+        "div",
+        "detail-identity"
+      ],
+      [
+        "a",
+        "contact-button"
+      ],
+      [
+        "div",
+        "stagesync-intro"
+      ],
+      [
+        "section",
+        "stagesync-hero"
+      ],
+      [
+        "div",
+        "stagesync-hero-layout"
+      ],
+      [
+        "div",
+        "stagesync-hero-copy"
+      ],
+      [
+        "p",
+        "stagesync-kicker"
+      ],
+      [
+        "span",
+        "stagesync-title-brand"
+      ],
+      [
+        "span",
+        "stagesync-title-description"
+      ],
+      [
+        "p",
+        "stagesync-title-zh"
+      ],
+      [
+        "p",
+        "stagesync-role"
+      ],
+      [
+        "figure",
+        "stagesync-hero-media"
+      ],
+      [
+        "img",
+        "stagesync-media-image"
+      ],
+      [
+        "canvas",
+        "stagesync-particles"
+      ],
+      [
+        "a",
+        "stagesync-scroll-cue"
+      ],
+      [
+        "div",
+        "stagesync-overview-transition"
+      ],
+      [
+        "section",
+        "stagesync-process"
+      ],
+      [
+        "div",
+        "stagesync-process-gallery"
+      ],
+      [
+        "h2",
+        "stagesync-process-overview"
+      ],
+      [
+        "div",
+        "stagesync-process-shots"
+      ],
+      [
+        "figure",
+        "stagesync-process-shot stagesync-process-shot-1"
+      ],
+      [
+        "button",
+        "stagesync-process-trigger"
+      ],
+      [
+        "img",
+        "stagesync-media-image "
+      ],
+      [
+        "span",
+        "stagesync-process-caption"
+      ],
+      [
+        "figure",
+        "stagesync-process-shot stagesync-process-shot-2"
+      ],
+      [
+        "button",
+        "stagesync-process-trigger"
+      ],
+      [
+        "img",
+        "stagesync-media-image "
+      ],
+      [
+        "span",
+        "stagesync-process-caption"
+      ],
+      [
+        "figure",
+        "stagesync-process-shot stagesync-process-shot-3"
+      ],
+      [
+        "button",
+        "stagesync-process-trigger"
+      ],
+      [
+        "img",
+        "stagesync-media-image "
+      ],
+      [
+        "span",
+        "stagesync-process-caption"
+      ],
+      [
+        "article",
+        "stagesync-process-copy"
+      ],
+      [
+        "div",
+        "stagesync-overview-runway"
+      ],
+      [
+        "div",
+        "stagesync-scroll-flip"
+      ],
+      [
+        "div",
+        "stagesync-scroll-flip-face stagesync-scroll-flip-front"
+      ],
+      [
+        "div",
+        "stagesync-scroll-flip-face stagesync-scroll-flip-back"
+      ],
+      [
+        "section",
+        "stagesync-features"
+      ],
+      [
+        "header",
+        "stagesync-features-heading"
+      ],
+      [
+        "div",
+        "stagesync-feature-list"
+      ],
+      [
+        "article",
+        "stagesync-feature"
+      ],
+      [
+        "header",
+        "stagesync-feature-heading"
+      ],
+      [
+        "div",
+        "stagesync-feature-demos"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "article",
+        "stagesync-feature"
+      ],
+      [
+        "header",
+        "stagesync-feature-heading"
+      ],
+      [
+        "div",
+        "stagesync-feature-demos"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "article",
+        "stagesync-feature"
+      ],
+      [
+        "header",
+        "stagesync-feature-heading"
+      ],
+      [
+        "div",
+        "stagesync-feature-demos"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "article",
+        "stagesync-feature"
+      ],
+      [
+        "header",
+        "stagesync-feature-heading"
+      ],
+      [
+        "div",
+        "stagesync-feature-demos"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "section",
+        "stagesync-feature-demo"
+      ],
+      [
+        "header",
+        "stagesync-feature-demo-heading"
+      ],
+      [
+        "div",
+        "stagesync-collaboration-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-web"
+      ],
+      [
+        "div",
+        "stagesync-feature-scene"
+      ],
+      [
+        "p",
+        "stagesync-dialogue stagesync-dialogue-vr"
+      ],
+      [
+        "div",
+        "stagesync-synced-pair"
+      ],
+      [
+        "div",
+        "stagesync-video-pair-grid"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-web"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "figure",
+        "stagesync-video-panel stagesync-video-panel-vr"
+      ],
+      [
+        "div",
+        "stagesync-video-surface"
+      ],
+      [
+        "video",
+        "stagesync-feature-video"
+      ],
+      [
+        "div",
+        "stagesync-shared-controls"
+      ],
+      [
+        "footer",
+        "stagesync-footer"
+      ]
+    ],
+    "projects/ar-cocktail/index.html": [
+      [
+        "body",
+        "cocktail-page"
+      ],
+      [
+        "a",
+        "skip"
+      ],
+      [
+        "header",
+        "detail-topbar cocktail-header"
+      ],
+      [
+        "a",
+        "detail-return"
+      ],
+      [
+        "a",
+        "detail-identity"
+      ],
+      [
+        "a",
+        "contact-button"
+      ],
+      [
+        "section",
+        "hero wrap"
+      ],
+      [
+        "div",
+        "hero-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "hero-intro"
+      ],
+      [
+        "dl",
+        "metadata"
+      ],
+      [
+        "div",
+        "hero-visual"
+      ],
+      [
+        "div",
+        "orbit orbit-one"
+      ],
+      [
+        "div",
+        "orbit orbit-two"
+      ],
+      [
+        "span",
+        "visual-note"
+      ],
+      [
+        "div",
+        "phone hero-phone"
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "div",
+        "hero-bottom"
+      ],
+      [
+        "nav",
+        "chapter-nav"
+      ],
+      [
+        "section",
+        "wrap insight"
+      ],
+      [
+        "div",
+        "section-heading"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "div",
+        "pain-grid"
+      ],
+      [
+        "figure",
+        "scene-figure"
+      ],
+      [
+        "div",
+        "photo-wrap pain-photo"
+      ],
+      [
+        "svg",
+        "hud"
+      ],
+      [
+        "circle",
+        "pulse"
+      ],
+      [
+        "circle",
+        "pulse"
+      ],
+      [
+        "div",
+        "hud-label glare"
+      ],
+      [
+        "div",
+        "hud-label load"
+      ],
+      [
+        "div",
+        "pain-cards"
+      ],
+      [
+        "article",
+        "pain-card"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "article",
+        "pain-card"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "div",
+        "bridge"
+      ],
+      [
+        "article",
+        "definition"
+      ],
+      [
+        "div",
+        "definition-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "div",
+        "tags"
+      ],
+      [
+        "div",
+        "definition-visual"
+      ],
+      [
+        "figure",
+        "product-photo"
+      ],
+      [
+        "section",
+        "wrap features"
+      ],
+      [
+        "div",
+        "section-heading feature-section-heading"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "article",
+        "feature"
+      ],
+      [
+        "div",
+        "feature-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "feature-headline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "figure",
+        "demo-stage"
+      ],
+      [
+        "div",
+        "phone "
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "button",
+        "media-toggle"
+      ],
+      [
+        "article",
+        "feature feature--onboarding"
+      ],
+      [
+        "div",
+        "feature-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "feature-headline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "div",
+        "tags"
+      ],
+      [
+        "div",
+        "dual-demo"
+      ],
+      [
+        "figure",
+        "demo-stage"
+      ],
+      [
+        "div",
+        "phone "
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "strong",
+        "demo-phase-title"
+      ],
+      [
+        "span",
+        "demo-phase-description"
+      ],
+      [
+        "button",
+        "media-toggle"
+      ],
+      [
+        "figure",
+        "demo-stage"
+      ],
+      [
+        "div",
+        "phone "
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "strong",
+        "demo-phase-title"
+      ],
+      [
+        "span",
+        "demo-phase-description"
+      ],
+      [
+        "button",
+        "media-toggle"
+      ],
+      [
+        "article",
+        "feature"
+      ],
+      [
+        "div",
+        "feature-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "feature-headline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "div",
+        "tags"
+      ],
+      [
+        "figure",
+        "demo-stage"
+      ],
+      [
+        "div",
+        "phone "
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "button",
+        "media-toggle"
+      ],
+      [
+        "article",
+        "feature"
+      ],
+      [
+        "div",
+        "feature-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "feature-headline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "figure",
+        "demo-stage"
+      ],
+      [
+        "div",
+        "phone "
+      ],
+      [
+        "div",
+        "phone-screen"
+      ],
+      [
+        "div",
+        "phone-placeholder"
+      ],
+      [
+        "div",
+        "screen-top"
+      ],
+      [
+        "div",
+        "glass-label"
+      ],
+      [
+        "div",
+        "screen-bottom"
+      ],
+      [
+        "div",
+        "island"
+      ],
+      [
+        "div",
+        "home-indicator"
+      ],
+      [
+        "button",
+        "media-toggle"
+      ],
+      [
+        "article",
+        "feature feature--modeling"
+      ],
+      [
+        "div",
+        "feature-copy"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "feature-headline"
+      ],
+      [
+        "p",
+        "body-copy"
+      ],
+      [
+        "div",
+        "tags"
+      ],
+      [
+        "figure",
+        "pipeline-figure"
+      ],
+      [
+        "div",
+        "pipeline-scroll"
+      ],
+      [
+        "div",
+        "pipeline-canvas"
+      ],
+      [
+        "ol",
+        "pipeline-steps"
+      ],
+      [
+        "li",
+        "pipeline-step"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "pipeline-description"
+      ],
+      [
+        "svg",
+        "pipeline-arrow"
+      ],
+      [
+        "li",
+        "pipeline-step"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "pipeline-description"
+      ],
+      [
+        "svg",
+        "pipeline-arrow"
+      ],
+      [
+        "li",
+        "pipeline-step"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "p",
+        "pipeline-description"
+      ],
+      [
+        "img",
+        "pipeline-image"
+      ],
+      [
+        "span",
+        "pipeline-scroll-hint"
+      ],
+      [
+        "section",
+        "closing wrap"
+      ],
+      [
+        "p",
+        "eyeline"
+      ],
+      [
+        "footer",
+        "case-footer wrap"
+      ]
+    ]
+  },
+  "media": {
+    "assets/images/ar-cocktail/pain-point-menu.jpg": "e227988dced6eaf40f220a6260d2e2023b5c122a4cb7abb8e87a9fb5639c9ae5",
+    "assets/images/ar-cocktail/03-raycasting.mov": "061e8ba64711f0d13aa1caf1b539dd1b51e6de9bbb48a78e46e7ca7a92a4f66f",
+    "assets/images/ar-cocktail/product-definition-ar.jpg": "80f6a551637534de09a4a499f5050b09ae9875a9ff9534aca0b0d36a2f45490c",
+    "assets/images/ar-cocktail/3d-modeling-process.png": "f2d91c787ea357d09c4a560fa529e21251d7d15d1d4efb3884989ffb0b218cc3",
+    "assets/images/ar-cocktail/02b-gesture-onboarding.mov": "7ffe23686fd7506b7173493c28e7acff521b8e62cd45be790e0ecb8c3c3ec02a",
+    "assets/images/ar-cocktail/02a-opening-sequence.mov": "4c4b9bbfac5c282c41b999681362569c5d68735ad10bb86630033de2be5a553d",
+    "assets/images/ar-cocktail/02-onboarding.mov": "aab6cdd9bc98432e5057d2bba2ef0c9183d7b84013999906c322b86b17888514",
+    "assets/images/ar-cocktail/hero-mockup.png": "121c1da324df0c6b8081911bd37bd7d9a52aec672bf0b1f96e4d496a9e293da8",
+    "assets/images/ar-cocktail/01-tracking.mov": "3992d31b33984d04f28fab73764d88b74ea1122f0a198d6376c72893b27efbcb",
+    "assets/images/ar-cocktail/04-lighting.mov": "0c29b4e20bf4894b30f67530c87a688d80b8402815328a5830ee32bc351f4c97",
+    "projects/stagesync/videos/VR_cue-add-fixture.mov": "45b86e375d14b9928fffc502dbc995a9e699849ff46c2ab469d44fcd020968e7",
+    "projects/stagesync/videos/WEB_teleport-request.mov": "6021e854860878e9d5b8531c169a2d64c422c5f5b6fd09ee547b41d8463ff6f3",
+    "projects/stagesync/videos/cue-switch-scenes.png": "2cf26f241245e21b0964d0359b959fc597367712eb19e78659a1f7acf5187bb3",
+    "projects/stagesync/videos/VR_lighting-led-colour-intensity.mov": "47cc140be836260b82b917686a03ab4a6fdbc931c755466f12b859aeab6469ae",
+    "projects/stagesync/videos/VR_first-person-live-stream.mov": "3c9f75e0340be21107605ed5266734b5f8a646a4142097a33a912dcea0bceffd",
+    "projects/stagesync/videos/VR_lighting-pan-tilt.mov": "0033a1f74c7d2655b0ee7d8e2a956c2a3b78c914133d33d38e33071a6028ad0b",
+    "projects/stagesync/videos/WEB_predefined-viewpoints.mov": "59130200c2c1baeed03a28d5716f8c390eba21b9f5173c4886e0dacbb5cd493a",
+    "projects/stagesync/videos/VR_teleport-request.mov": "4221b5813631483f80e828fa64b8f6097dd606095b1624f71b05debdcb8f2df1",
+    "projects/stagesync/videos/WEB_lighting-pan-tilt.mov": "5dd082b74ddb3e61e83230422ffacffa4fd71d6e447f60c1297201cef37c3634",
+    "projects/stagesync/videos/lighting-pan-tilt.png": "1c2de808c7a0529ad4ff4125030a973e91fa0dcd648e106af47cf718ba2830c7",
+    "projects/stagesync/videos/first-person-live-stream.png": "267426a81ad9c53e29b1061c887a6e24c0ab7e04634206aee1bf160acb2d79a6",
+    "projects/stagesync/videos/WEB_lighting-led-colour-intensity.mov": "3192e0910d52c905b7075c3a4aeb5657ff1c4c6e1113fabd03e983cfc19a4e8c",
+    "projects/stagesync/videos/lighting-led-colour-intensity.png": "e8fafc10c5bc23781ca9ba786d396cad7e0db58dc908208392a9179dd1fbc21f",
+    "projects/stagesync/videos/iPad_Bezel.png": "b04553028b390378d4312f9de33d31aa53792d263c08a181ea339ccce206a70b",
+    "projects/stagesync/videos/WEB_first-person-live-stream.mov": "bc1c767070523663e602656dc6ec8b94ddae17a85ebfaded5e9354cbbb3c026a",
+    "projects/stagesync/videos/WEB_cue-add-fixture.mov": "c1b2ff9116abd9d69fc10d645dd5412e8015531055e496073fdf50b59130a5ad",
+    "projects/stagesync/videos/teleport-request.png": "c3a9a7e40c483cb8e4fd6a90f7a1db0cbcafa5308941d45f0546c36657c8a010",
+    "projects/stagesync/videos/WEB_cue-switch-scenes.mov": "3dc12974027e2d60d402828cd4cb6b3a1feed98145a5ce80e1a4bf8f169c9e4a",
+    "projects/stagesync/videos/stagesync-collaboration-diagram.svg": "c5e17958de00cab32dbd43bdba50ee2cd4b997dbad37b845f58368c71d5a74e1",
+    "projects/stagesync/videos/cue-add-fixture.png": "dc4fd763a28f5cce16df793b830ccb67f0353c450d272ecefd314f660ddb782b",
+    "projects/stagesync/videos/VR_cue-switch-scenes.mov": "b2edd59d14aede4b222d91b14e6383af26557b8fac0c2a06de1fa64d1f72221c",
+    "projects/stagesync/videos/predefined-viewpoints.png": "23c0db8a36bf6a9803ed64930269cba13113864d1ab4814d2fe57af0cbd09945",
+    "projects/stagesync/videos/VR_predefined-viewpoints.mov": "c43397a863e243d67615df45461370374cf2b597226c58cb0af987528bb99ff2",
+    "projects/stagesync/videos/stagesync-collaboration-diagram-hd.png": "741af045cfbbb5697449a8c5713b7ed30c855824284b266b4c8f2c956f839013",
+    "projects/stagesync/process/user-testing.png": "31124983fc22e2a49535e09ad257f3bdf3572754223f746124e5a326c3ed4174",
+    "projects/stagesync/process/wickham-theatre.jpg": "a8338a601746df7bfd82d5e4978a8cec4d8d864dd62a2368ae6fe4e700b6ce43",
+    "projects/stagesync/process/team-members.png": "a673fa77de07a0670d2a6d46f41e8616a70723d50458ff68a711e10a5dc2a499",
+    "projects/stagesync/cover/STAGESYNC_Cover.png": "8b04aad9126350d7cd92179db2d3d684cecbb05ac070bb59ebe8c9d87cb5a8eb",
+    "projects/past-projects/page-29.jpg": "d1887fc6ede5974ecd2472845bd200ddda5f68d762187bda0f8a82143427a60b",
+    "projects/past-projects/page-01.jpg": "89b0f765787728f75e2fd5ff78269aee050b736cc10b77050101d0fb98b8a49a",
+    "projects/past-projects/page-15.jpg": "627129a00245f11da0768492456352ae56b44a5ea49e4294d3bdd4836be3a428",
+    "projects/past-projects/page-14.jpg": "c41195ffa46fbaa424f39041d662c8e16879d69b034f07491eee686469a18ce9",
+    "projects/past-projects/page-28.jpg": "7e0393b12c147222256c4953d942b23960cda62b1e34a6f3e3b0c0393f67a64f",
+    "projects/past-projects/page-16.jpg": "7e0ab17d8e1fb2e4c36dfd0135fab083bfa8a678e86c26a66866b719788c8ce9",
+    "projects/past-projects/page-03.jpg": "0689b37df651207bdcd29cab4db146f91e135c44289bb6c814df9945e5d8b1fd",
+    "projects/past-projects/page-17.jpg": "e4c9492d08d29e74c182b2873909f1dd850bf0ad149bccd7bd79717825d95047",
+    "projects/past-projects/page-13.jpg": "43c55648b0aeb974cb9ef4b5f2d4bcea3039471a80c9d010f859996429788f46",
+    "projects/past-projects/page-07.jpg": "356d3346b5ef46b8bc041bdd4e3d2c7e5d5e02e29727896047c645a6865e2766",
+    "projects/past-projects/page-06.jpg": "e3011aba5f18c274d3b1038c0d0a2d178fe9d9d2524beeeba02ceff64cf958fe",
+    "projects/past-projects/page-12.jpg": "635c85807a2499dafaafd7e7c7981e2c345d0deb8f695d628f793050e7fd7208",
+    "projects/past-projects/page-04.jpg": "a7f3f49bafd4fb09e76d169bda016e5734a71c401e13155a280349ea1c13521d",
+    "projects/past-projects/page-10.jpg": "6516056deb7094660968b7c32036672dceaf6ddbb0bde832e7053057a736784c",
+    "projects/past-projects/page-38.jpg": "0defaa166ad1054b441ae3a04dd5e33b47203f8e24ba7499a364a3cfe755490b",
+    "projects/past-projects/page-39.jpg": "4af61e89bca153be5e3e3fd744448c08f22c1f5d5dc82526314789d707978dff",
+    "projects/past-projects/page-11.jpg": "b9d954eec1652f9133486b9caf534a64d10bba9fb7f6e9130171051b66bb86c0",
+    "projects/past-projects/page-05.jpg": "dd727ce960166f3df34674c2277f23198a66ebb372fd6406dc5a9dee6cafc3b5",
+    "projects/past-projects/page-43.jpg": "2878062d3bbc9c9fec86d18e2c6c45854d55cbc607cbf4e66b0630da7369d3b7",
+    "projects/past-projects/page-42.jpg": "681d1bd542877e74a1b1473b413717ddac0e6fcb743f16d3f4f486c0f8f3304c",
+    "projects/past-projects/page-40.jpg": "4861590ce511a8c8b639c57533ebb9bce37a1a4c959e6d3e478ac5737e71b0de",
+    "projects/past-projects/page-41.jpg": "59e0649c47cf89168f01981a3bc261e07c236ffa0a1005d81d20613df8847e96",
+    "projects/past-projects/page-45.jpg": "85030d7325849e08414c707266cdd615587ecc41b9d24d435c2820abcc04f836",
+    "projects/past-projects/page-44.jpg": "61f965ed76b4ed8dcd9701ffd45365ff87d6c19a72e87677aa97a5b16bd0a3b1",
+    "projects/past-projects/page-46.jpg": "696bbec05cd59d3e13ee0e4c144d00c0d2f7ea0177b6386b61b211e229e2248d",
+    "projects/past-projects/page-08.jpg": "157624eac7db4fe38804c90f1490213a998ff87fee3c4a2acbf073429610654f",
+    "projects/past-projects/page-20.jpg": "8ef09f60efdfce118eeceb4f6006e0fd750debd7cf5a21bf08bfe37fb53622b9",
+    "projects/past-projects/page-34.jpg": "15642040c11ff689ed90ea3dfe53052c8be67ab9e67b81f006b47425af3cee89",
+    "projects/past-projects/page-35.jpg": "b8ce82428e78bfe0ba2082141b727bae534bf10f9cf1c1316ab3fde71201508a",
+    "projects/past-projects/page-21.jpg": "6c47be3140dc863e15ac408cfdc74ec1458008585014899de317bd0ddeaf2753",
+    "projects/past-projects/page-09.jpg": "96b4d719dd6a7aeec2713b4623c24f11f342d36014c9c3afd56e122caac36b1e",
+    "projects/past-projects/page-37.jpg": "6e22f8109c40509f9ae75486a89a2ffe23136beb58d3c1cfc47fabb185506e6e",
+    "projects/past-projects/page-23.jpg": "ed2397da85031fdb56dcdef36723d661bd46723189c01cf24196c2665cb0014c",
+    "projects/past-projects/page-22.jpg": "5e81bca069b84438865ee78e1e03611e10632c39bddec0e13ab9b2f82271037d",
+    "projects/past-projects/page-36.jpg": "56273830cabef7e00a77df6fcb7474acce25e5434cd3ba999404c30cb8d916f9",
+    "projects/past-projects/page-32.jpg": "30a0f8e87311286f2c9514df4831dff4e2a618ec175e08e89248d683f26a23ae",
+    "projects/past-projects/page-26.jpg": "06b4cb7ce7007581c74dc6dbf8eba2e8d1f4d2cf3bab737d7ec38feee9652684",
+    "projects/past-projects/page-27.jpg": "5d923f32b96e74cc514ed403fc1042d2ee05471211f44c68d5ea7c96f6f0faf7",
+    "projects/past-projects/page-33.jpg": "48aafb91ef76e260e6ea12045f9ed6139516392919c679a1134fa1de87ce11c5",
+    "projects/past-projects/page-25.jpg": "46da329fb448c7d9e33df449e6f0d8f38ebe1c7625f8465d27e37fb69c4be372",
+    "projects/past-projects/page-31.jpg": "600c5171fadb9de21864fa68463968da4ab953577cc885eeb0bfaa0223a615d6",
+    "projects/past-projects/page-19.jpg": "7047d9fee102a11421b3f1cc9223429d41f4c4cdd60af82a122020b50df3196b",
+    "projects/past-projects/page-18.jpg": "a5ac951f06f4244bd8dd55d18a32f6779af09a89c30b741d6bd20a8de9d33335",
+    "projects/past-projects/page-30.jpg": "8ab77ac6a5f98cedcecbed9a82a5491b9c60cd1f26fec703bfae5a995eb677ee",
+    "projects/past-projects/page-24.jpg": "26ec53f6ea481cdb2b0794818000a242ae469a21cdbd8aee8f2a19f9e9e1e020",
+    "projects/about-me/about-me.png": "95c2dc16f0bc933fc43538e559476aa14cabf81747a9042c69525b66fc8a3fe3",
+    "avm/vimeo-thumbnail.jpg": "b92a8d18b4e15860abc153256cef78cd1b6c2e6f04a4aec40bf55cb6a9d7d3c2",
+    "avm/bezel.png": "ba57b6333236727c1204c3e9f03a44b63f02432e39002e4ec927574028f1f33a",
+    "avm/media/faq-handbook.mov": "6a558242e397f056d8cab1251473fd5dd6b771a4cbe5a658f6f10864bc4a35c5",
+    "avm/media/prototype.mov": "ea3f62ce7896b1d8779324253284ddc16138bc3341a96300653372253d1139f0",
+    "avm/reports/ux/page-1.jpg": "1e38515fdd48ac6a2464905cc963638c5283f01cf53a9ae6c3fd47bf012f97c2",
+    "avm/reports/ux/page-3.jpg": "9a5cd7d5fe7adef19be84c3180a66fa8afc4e39b8aaf1e7910eed95513fcde1a",
+    "avm/reports/ux/page-2.jpg": "2794513b0dd6f29ff2aacc3c0fec0b3f9d9341cea863f44062e3be7ab1002da5",
+    "avm/reports/ux/page-5.jpg": "ecee59a7aa0b79704eb77cb556903c9fae2c48c74ced2eb9d4a8bc8d7ff03854",
+    "avm/reports/ux/page-4.jpg": "557095e7f6205ca9815f6034d688cf97d0d98f38ccf71f4f2af262d3afb03d1d",
+    "avm/reports/competitive/page-01.jpg": "091d2c02e6e987bc026395de6446f7bc5e1c3cd66dc211b8ae2982d7df5514c7",
+    "avm/reports/competitive/page-15.jpg": "d655be19316dee741c356a440db4898989bac6ea309e0cf9b497c228ee2998bf",
+    "avm/reports/competitive/page-14.jpg": "f766e2eabf0fa9f5c64b5768183d1047452bb1204e0d1e5843b0a4fc9796f132",
+    "avm/reports/competitive/page-02.jpg": "2cc77fc775328503c1bde0133cd511da34626166511ab2b92c2d80f44a54e86d",
+    "avm/reports/competitive/page-03.jpg": "3a824d830687c8be40af9dc35ab9c14ba543f79fa366bbc78c623ee124f90294",
+    "avm/reports/competitive/page-13.jpg": "a161946040f55ded0ddeb8b33f433455d21e45794818cd9b27231921b338aec1",
+    "avm/reports/competitive/page-07.jpg": "7663acc87232df458c16faf53991f541a3688cd4a84c01fd85d8a5a48bae0766",
+    "avm/reports/competitive/page-06.jpg": "42063da689c371d31d7854aba0c55aef01b6e7039b912456654a2c2d572bbd0d",
+    "avm/reports/competitive/page-12.jpg": "dbc712110b3f036045489d953cd29283827e2b91daa1c09c50cce0f52cf99c8d",
+    "avm/reports/competitive/page-04.jpg": "6c039c553ecdf47e88c8005b546d4437035bcbe19336f94591fb15887b875937",
+    "avm/reports/competitive/page-10.jpg": "8d715a358726b9b7d09256a2bb083e82da2e5107e9be87983a1e301601b81aa4",
+    "avm/reports/competitive/page-11.jpg": "a47562a3f10d718c988e89c20749d9df3623e7e02d3aae072ea65fc14beb82ef",
+    "avm/reports/competitive/page-05.jpg": "387bfdce444e927ead78b61d8f5bf7d0e016df57a6655e60d7644bd9a4734a30",
+    "avm/reports/competitive/page-08.jpg": "0d98aada6a6f0af1563ae22d5d93dbfb56af3c7320b7a8c1698c174d63f312ab",
+    "avm/reports/competitive/page-09.jpg": "f4ee4f05abe12c15a89642867981ef0b56ee8324d1ce9ed98be23dfd35267d2c",
+    "avm/reports/proposal/page-1.jpg": "55e1e6a20d84ac9a6a13c1c5eeced5ea4b2322e69b96df1a175340fa25a44ea3",
+    "avm/reports/proposal/page-3.jpg": "9ff99c6bb64816f03a9658aca91b416a5ebf0cbf63cbb73621d237fefd8d2351",
+    "avm/reports/proposal/page-2.jpg": "a98bfe6494886467de3b1124160947da37362850186083cd42b035f86b16d5e9",
+    "avm/reports/proposal/page-6.jpg": "f020260de15ecfb61502360fc579f0899012fe7e65b55fa242d106ed45cca823",
+    "avm/reports/proposal/page-7.jpg": "eebb0b1963fef603c1f2af3a9da4045b87405a72a55dab5cc220fb9097216d4a",
+    "avm/reports/proposal/page-5.jpg": "fddb94b06af5bca95b3793539bcd2ab22d6e1f1e27327115a00297da16233beb",
+    "avm/reports/proposal/page-4.jpg": "54aa268172b78b94b0e1e657eda9932a1201751eb4b7766bbb1b104aace0d9ad",
+    "avm/reports/proposal/page-8.jpg": "5dda29bab3967801a6dc0e32b12801b93ec484a32b8850e60f273b890b4eecbe",
+    "avm/reports/feature/page-1.jpg": "5d9722ebc785dbd89c27075bcaf0d448d6159d4f52d8d6bc9ca15b6fccb99959",
+    "avm/reports/feature/page-3.jpg": "e3993527a22aadeb7b162e27d2d78ee6dd914dee7ec9aff88b7cc5f40f6f1461",
+    "avm/reports/feature/page-2.jpg": "dc785b71becbf2bb1613bdac5be4960fe2c192153ea29938e566f9253299bb3e",
+    "avm/reports/feature/page-6.jpg": "da3c487b8702a0cf4df68099c7c69ca0a98e2c9fe92b7f3bcb59bab47ccba267",
+    "avm/reports/feature/page-7.jpg": "2a60fb82c4ac7983c4aad41aa601c48905f761de222f1af7be030d46944ff1b3",
+    "avm/reports/feature/page-5.jpg": "7eab384e99573a1da835bf5ffe8746cff6577661bdf37397f2d813e61f1f847c",
+    "avm/reports/feature/page-4.jpg": "2603339315a77f783e851fd60fbddd9e7a4107606120c2c926eb64e51f3e16a9",
+    "avm/reports/feature/page-8.jpg": "4364196074820e94a2445de474eaa8ea70fc614b0536b876e193f92e8d2ae423",
+    "fonts/archivo-black.woff2": "25f33e61cf995abd6be62931cf03bf427286259177b43618cc410ee0157cfd30"
+  }
+}
