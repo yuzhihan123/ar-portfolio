@@ -1,5 +1,5 @@
 import { i as react } from './framework-CXnKph_e.js';
-import Portfolio, { PastProjects } from './page-BF0vudud.js?v=2b01dd3efcdc';
+import Portfolio, { PastProjects } from './page-BF0vudud.js';
 import { StageSyncDetail } from './StageSyncDetail-BKSC_3HN.js';
 import { AboutMeDetail } from './AboutMeDetail-CvB5rU5v.js';
 import { AvmApaDetail } from './AvmApaDetail-CEerx_TU.js';

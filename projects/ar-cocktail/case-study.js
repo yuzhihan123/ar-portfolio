@@ -35,12 +35,6 @@ async function loadMedia(screen) {
     return;
   }
   const state = mediaStates.get(screen);
-  const caption = screen.closest('figure').querySelector('[data-media-status]');
-  function setStatus(message = '') {
-    caption.textContent = message;
-    caption.hidden = !message;
-  }
-  setStatus('演示加载中…');
   const gif = mediaRoot + key + '.gif';
   const useGif = () => {
     toggle.hidden = false;
@@ -52,61 +46,41 @@ async function loadMedia(screen) {
     };
   };
   const candidates = screen.dataset.video ? [screen.dataset.video] : [sitePath('assets/videos/ar-cocktail/') + key + '.mp4', mediaRoot + key + '.mov'];
-  // Declared video URLs are checked at build time: start loading without a HEAD round trip.
-  let source = screen.dataset.video;
-  if (!source) {
-    for (const candidate of candidates) { if (await exists(candidate)) { source = candidate; break; } }
-  }
-  if (!source) {
-    setStatus();
-    if (await exists(gif)) useGif();
-    return;
-  }
+  let source;
+  for (const candidate of candidates) { if (await exists(candidate)) { source = candidate; break; } }
+  if (!source) { if (await exists(gif)) useGif(); return; }
   // Setting autoplay=false leaves IntersectionObserver in control of playback.
   video.autoplay = false;
   video.muted = true;
   video.defaultMuted = true;
   video.loop = true;
   video.playsInline = true;
-  const syncButton = () => { toggle.textContent = state.failed ? '重新加载' : video.paused ? '播放演示' : '暂停演示'; };
+  const syncButton = () => { toggle.textContent = video.paused ? '播放演示' : '暂停演示'; };
   video.addEventListener('play', syncButton);
   video.addEventListener('pause', syncButton);
   video.addEventListener('loadeddata', () => {
-    setStatus();
     video.hidden = false;
     placeholder.hidden = true;
     screen.closest('figure').querySelectorAll('[data-placeholder-caption]').forEach(label => { label.hidden = true; });
   });
-  video.addEventListener('waiting', () => {
-    if (state.visible && !video.paused) setStatus('演示缓冲中…');
-  });
-  video.addEventListener('playing', () => setStatus());
-  video.addEventListener('error', () => {
+  video.addEventListener('error', async () => {
     state.failed = true;
-    video.pause();
-    video.hidden = true;
-    placeholder.hidden = false;
-    toggle.hidden = false;
-    setStatus('视频暂时无法加载，请重试。');
-    syncButton();
-  });
+    video.pause(); video.hidden = true; placeholder.hidden = false; toggle.hidden = true;
+    if (await exists(gif)) useGif();
+    else {
+      const caption = screen.closest('figure').querySelector('[data-media-status]');
+      caption.hidden = false;
+      caption.textContent = '当前浏览器无法播放此视频。';
+    }
+  }, { once: true });
   toggle.hidden = false;
   toggle.onclick = () => {
-    if (state.failed) {
-      state.failed = false;
-      state.manualPaused = false;
-      setStatus('演示加载中…');
-      video.load();
-      syncButton();
-      syncPlayback(state);
-      return;
-    }
     if (video.paused) {
       state.manualPaused = false;
       video.play().catch(syncButton);
     } else { state.manualPaused = true; video.pause(); }
   };
-  video.preload = 'auto';
+  video.preload = 'metadata';
   video.src = source;
   state.ready = true;
   syncButton();
@@ -114,7 +88,7 @@ async function loadMedia(screen) {
 }
 const loader = new IntersectionObserver(entries => entries.forEach(entry => {
   if (entry.isIntersecting) { loader.unobserve(entry.target); loadMedia(entry.target); }
-}), { rootMargin: '600px' });
+}), { rootMargin: '250px' });
 const playbackObserver = new IntersectionObserver(entries => entries.forEach(entry => {
   const state = mediaStates.get(entry.target);
   state.visible = entry.isIntersecting && entry.intersectionRatio >= .15;
