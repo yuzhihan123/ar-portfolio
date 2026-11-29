@@ -25,7 +25,14 @@ for f in root.rglob('*.html'):
  if route!='404.html':
   expected='https://yuzhihan123.github.io/ar-portfolio/'+route.removesuffix('index.html')
   assert p.canonical==expected and p.meta['og:url']==expected,route
- if route in baseline['detail_classes']:assert p.classes==baseline['detail_classes'][route],route
+ if route in baseline['detail_classes']:
+  # Approved additive evaluation section: keep validating the original DOM baseline.
+  original=f.read_text()
+  if route=='projects/ar-cocktail/index.html':
+   original=re.sub(r'<section class="wrap evaluation" id="critical-evaluation".*?</section>','',original,flags=re.S)
+   original=re.sub(r'<dialog class="eval-lightbox".*?</dialog>','',original,flags=re.S)
+  core=Page();core.feed(original)
+  assert core.classes==baseline['detail_classes'][route],route
 for route,digest in baseline['css'].items():
  s=(root/route).read_text();assert sha(re.sub(r'url\([^)]*\)','url(RESOURCE)',s))==digest,route
 for route,digest in baseline['media'].items():
