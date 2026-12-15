@@ -30,8 +30,8 @@ async function loadMedia(screen) {
     image.src = url;
   }
   if (key === 'hero') {
-    const url = mediaRoot + 'hero-mockup.png';
-    if (await exists(url)) showImage(url);
+    const url = mediaRoot + 'hero-mockup.webp';
+    showImage(url);
     return;
   }
   const state = mediaStates.get(screen);
@@ -106,7 +106,10 @@ async function loadMedia(screen) {
       video.play().catch(syncButton);
     } else { state.manualPaused = true; video.pause(); }
   };
-  video.preload = 'auto';
+  video.poster = source.replace('.web.mp4', '.web.poster.jpg');
+  video.hidden = false;
+  placeholder.hidden = true;
+  video.preload = 'metadata';
   video.src = source;
   state.ready = true;
   syncButton();
@@ -128,7 +131,8 @@ document.querySelectorAll('[data-media]').forEach(screen => {
     mediaStates.set(screen, { video, toggle: screen.closest('figure').querySelector('.media-toggle'), visible: false, ready: false, failed: false, manualPaused: false });
     playbackObserver.observe(screen);
   }
-  loader.observe(screen);
+  if (screen.dataset.media === 'hero') loadMedia(screen);
+  else loader.observe(screen);
 });
 document.addEventListener('visibilitychange', () => mediaStates.forEach(syncPlayback));
 const phone = document.querySelector('[data-parallax]');

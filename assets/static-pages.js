@@ -1,6 +1,6 @@
 import { i as react } from './framework-CXnKph_e.js';
-import Portfolio, { PastProjects } from './page-BF0vudud.js?v=2b01dd3efcdc';
-import { StageSyncDetail } from './StageSyncDetail-BKSC_3HN.js';
+import Portfolio, { PastProjects } from './page-BF0vudud.js?v=12ce6bada66f';
+import { StageSyncDetail } from './StageSyncDetail-BKSC_3HN.js?v=3bef63795290';
 import { AboutMeDetail } from './AboutMeDetail-CvB5rU5v.js';
 import { AvmApaDetail } from './AvmApaDetail-CEerx_TU.js';
 import { TransitionController } from './TransitionController-CZJnLwVM.js';
